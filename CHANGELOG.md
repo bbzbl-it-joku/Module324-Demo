@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.0 (2025-10-27)
+
+
+### Features
+
+* **nginx:** show some magic ([c64e228](https://github.com/bbzbl-it-joku/Module324/commit/c64e22818e1b35d831d60b77409b71d380ebdd5f))
+
 ## [1.3.0](https://github.com/herrhodel/modul-324-muster/compare/v1.2.3...v1.3.0) (2025-08-08)
 
 
